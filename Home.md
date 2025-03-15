@@ -52,4 +52,4 @@ Welcome to the official Wiki for the Cybersecurity Awareness Game. This Wiki con
 
 ## Getting Started
 
-If you're new to this Wiki, we recommend starting with the [Game Concept](./Overview/Concept.md) page to understand the educational goals of the project, followed by the [Code Structure](./Technical/CodeStructure.md) page for a technical overview. 
+If you're new to this Wiki, I recommend starting with the [Game Concept](./Overview/Concept.md) page to understand the educational goals of the project, followed by the [Code Structure](./Technical/CodeStructure.md) page for a technical overview. 
